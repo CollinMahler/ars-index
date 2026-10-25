@@ -2324,7 +2324,8 @@
       "tramp / lady / scamp / annette / colette / danielle pre-production color key / concept art",
       "lady and the tramp ii: scamp’s adventure",
       "walt disney",
-      "2001"
+      "2001",
+      "andrew phillipson"
     ]
   },
   {
@@ -2338,7 +2339,8 @@
       "tramp / scamp / buster pre-production color key / concept art",
       "lady and the tramp ii: scamp’s adventure",
       "walt disney",
-      "2001"
+      "2001",
+      "andrew phillipson"
     ]
   },
   {
@@ -2407,7 +2409,7 @@
       "pinocchio",
       "walt disney",
       "1940",
-      "vladimir bill tytla",
+      "vladimir bill ",
       "robert w. bob carlson"
     ]
   },
@@ -2464,7 +2466,7 @@
       "fantasia",
       "walt disney",
       "1940",
-      "vladimir bill tytla"
+      "vladimir bill "
     ]
   },
   {
@@ -4357,6 +4359,19 @@
     ]
   },
   {
+    "title": "Andrew Phillipson",
+    "url": "/andrew-phillipson",
+    "image": "https://static1.squarespace.com/static/696e7f9b5a5d6f32257f6443/t/6ad1877aa9058f60f03cae2a/1792116602257/LATTII_TrampLadyScampAnnetteColetteDanielle_ColorKey.png",
+    "movie": "",
+    "studio": "",
+    "year": "",
+    "keywords": [
+      "andrew phillipson",
+      "lady and the tramp ii: scamp’s adventure",
+      "walt disney"
+    ]
+  },
+  {
     "title": "Robert W. 'Bob' Carlson",
     "url": "/robert-w-bob-carlson",
     "image": "https://static1.squarespace.com/static/696e7f9b5a5d6f32257f6443/t/69fd68caf78f5658027ba561/1778215114894/P_STROMBOLI_Drawing_C60.png",
@@ -4371,7 +4386,7 @@
     ]
   },
   {
-    "title": "Vladimir 'Bill' Tytla",
+    "title": "Vladimir 'Bill' ",
     "url": "/vladimir-bill-tytla",
     "image": "https://static1.squarespace.com/static/696e7f9b5a5d6f32257f6443/t/6a9cea3fcd0b135e2a975f94/1788668479859/F_Chernabog_Drawing_208.png",
     "movie": "",
