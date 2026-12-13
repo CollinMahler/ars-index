@@ -2681,7 +2681,7 @@
   {
     "title": "Marvel",
     "url": "/marvel",
-    "image": "https://static1.squarespace.com/static/696e7f9b5a5d6f32257f6443/t/6b131a117c54cb78892b1558/1796413969894/USM_TSS_Spider-ManNickFury_Drawing_A10.png",
+    "image": "https://static1.squarespace.com/static/696e7f9b5a5d6f32257f6443/t/6b1da7129813f831b0405528/1797105426363/XM_TPSS_Cyclops_Cel_C35.png",
     "movie": "",
     "studio": "",
     "year": "",
@@ -2714,6 +2714,33 @@
       "ultimate spider-man",
       "marvel",
       "2013"
+    ]
+  },
+  {
+    "title": "X-Men (1992 - 1997)",
+    "url": "/x-men-1992-1997",
+    "image": "https://static1.squarespace.com/static/696e7f9b5a5d6f32257f6443/t/6b1da7129813f831b0405528/1797105426363/XM_TPSS_Cyclops_Cel_C35.png",
+    "movie": "",
+    "studio": "Marvel",
+    "year": "1992 - 1997",
+    "keywords": [
+      "x-men (1992 - 1997)",
+      "marvel",
+      "1992 - 1997"
+    ]
+  },
+  {
+    "title": "Cyclops Production Cel (C35)",
+    "url": "/cyclops-production-cel-c35",
+    "image": "https://static1.squarespace.com/static/696e7f9b5a5d6f32257f6443/t/6b1da7129813f831b0405528/1797105426363/XM_TPSS_Cyclops_Cel_C35.png",
+    "movie": "X-Men",
+    "studio": "Marvel",
+    "year": "1994",
+    "keywords": [
+      "cyclops production cel (c35)",
+      "x-men",
+      "marvel",
+      "1994"
     ]
   },
   {
