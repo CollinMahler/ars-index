@@ -1187,7 +1187,7 @@
   {
     "title": "Fox",
     "url": "/fox",
-    "image": "https://images.squarespace-cdn.com/content/v1/696e7f9b5a5d6f32257f6443/ceb866b8-e0af-47a8-bf4b-0f1950fa4327/TS_TCWMS_NUMBER2_A-1_Drawing.png",
+    "image": "https://static1.squarespace.com/static/696e7f9b5a5d6f32257f6443/t/6b2749bc5eefc76c475b4998/1797736892231/TS_TSAM_MARGE_C-1_Drawing.png",
     "movie": "",
     "studio": "",
     "year": "",
@@ -1198,7 +1198,7 @@
   {
     "title": "The Simpsons (1987 - Present)",
     "url": "/the-simpsons-1987-present",
-    "image": "https://images.squarespace-cdn.com/content/v1/696e7f9b5a5d6f32257f6443/ceb866b8-e0af-47a8-bf4b-0f1950fa4327/TS_TCWMS_NUMBER2_A-1_Drawing.png",
+    "image": "https://static1.squarespace.com/static/696e7f9b5a5d6f32257f6443/t/6b2749bc5eefc76c475b4998/1797736892231/TS_TSAM_MARGE_C-1_Drawing.png",
     "movie": "",
     "studio": "Fox",
     "year": "1987 - Present",
@@ -1248,6 +1248,20 @@
       "the simpsons",
       "fox",
       "2002"
+    ]
+  },
+  {
+    "title": "Marge Rough Production Drawing",
+    "url": "/marge-rough-production-drawing",
+    "image": "https://static1.squarespace.com/static/696e7f9b5a5d6f32257f6443/t/6b2749bc5eefc76c475b4998/1797736892231/TS_TSAM_MARGE_C-1_Drawing.png",
+    "movie": "The Simpsons",
+    "studio": "Fox",
+    "year": "2005",
+    "keywords": [
+      "marge rough production drawing",
+      "the simpsons",
+      "fox",
+      "2005"
     ]
   },
   {
